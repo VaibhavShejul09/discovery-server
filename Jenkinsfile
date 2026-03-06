@@ -3,6 +3,6 @@
 microservicePipeline(
 
 serviceName : "discovery-server",
-dockerImage : "shejulv088/jenkins_discovery_server"
+dockerImage : "shejulv088/final_discovery_server"
 
 )
